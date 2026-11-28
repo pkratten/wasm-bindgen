@@ -73,6 +73,26 @@ extern "C" {
     #[wasm_bindgen(method, setter = "isStatic")]
     pub fn set_is_static(this: &XrgpuCylinderLayerInit, val: bool);
     #[cfg(web_sys_unstable_apis)]
+    #[cfg(feature = "XrLayerLayout")]
+    #[doc = "Get the `layout` field of this object."]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrLayerLayout`, `XrgpuCylinderLayerInit`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    #[wasm_bindgen(method, getter = "layout")]
+    pub fn get_layout(this: &XrgpuCylinderLayerInit) -> Option<XrLayerLayout>;
+    #[cfg(web_sys_unstable_apis)]
+    #[cfg(feature = "XrLayerLayout")]
+    #[doc = "Change the `layout` field of this object."]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrLayerLayout`, `XrgpuCylinderLayerInit`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    #[wasm_bindgen(method, setter = "layout")]
+    pub fn set_layout(this: &XrgpuCylinderLayerInit, val: XrLayerLayout);
+    #[cfg(web_sys_unstable_apis)]
     #[doc = "Get the `mipLevels` field of this object."]
     #[doc = ""]
     #[doc = "*This API requires the following crate features to be activated: `XrgpuCylinderLayerInit`*"]
@@ -280,6 +300,13 @@ impl XrgpuCylinderLayerInit {
     #[deprecated = "Use `set_is_static()` instead."]
     pub fn is_static(&mut self, val: bool) -> &mut Self {
         self.set_is_static(val);
+        self
+    }
+    #[cfg(web_sys_unstable_apis)]
+    #[cfg(feature = "XrLayerLayout")]
+    #[deprecated = "Use `set_layout()` instead."]
+    pub fn layout(&mut self, val: XrLayerLayout) -> &mut Self {
+        self.set_layout(val);
         self
     }
     #[cfg(web_sys_unstable_apis)]

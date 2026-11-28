@@ -6,7 +6,7 @@
  * https://immersive-web.github.io/webxr-webgpu-binding/
  */
 
- partial dictionary GPURequestAdapterOptions {
+partial dictionary GPURequestAdapterOptions {
     boolean xrCompatible = false;
 };
 

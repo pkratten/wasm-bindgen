@@ -11744,6 +11744,55 @@ mod gen_XrBoundedReferenceSpace;
 #[allow(unused_imports)]
 pub use gen_XrBoundedReferenceSpace::*;
 
+#[cfg(feature = "XrCompositionLayer")]
+#[allow(non_snake_case)]
+mod gen_XrCompositionLayer;
+#[cfg(feature = "XrCompositionLayer")]
+#[allow(unused_imports)]
+pub use gen_XrCompositionLayer::*;
+
+#[cfg(feature = "XrCubeLayer")]
+#[allow(non_snake_case)]
+mod gen_XrCubeLayer;
+#[cfg(feature = "XrCubeLayer")]
+#[allow(unused_imports)]
+pub use gen_XrCubeLayer::*;
+
+#[cfg(feature = "XrCubeLayerInit")]
+#[allow(non_snake_case)]
+mod gen_XrCubeLayerInit;
+#[cfg(feature = "XrCubeLayerInit")]
+#[allow(unused_imports)]
+pub use gen_XrCubeLayerInit::*;
+
+#[cfg(feature = "XrCylinderLayer")]
+#[allow(non_snake_case)]
+mod gen_XrCylinderLayer;
+#[cfg(feature = "XrCylinderLayer")]
+#[allow(unused_imports)]
+pub use gen_XrCylinderLayer::*;
+
+#[cfg(feature = "XrCylinderLayerInit")]
+#[allow(non_snake_case)]
+mod gen_XrCylinderLayerInit;
+#[cfg(feature = "XrCylinderLayerInit")]
+#[allow(unused_imports)]
+pub use gen_XrCylinderLayerInit::*;
+
+#[cfg(feature = "XrEquirectLayer")]
+#[allow(non_snake_case)]
+mod gen_XrEquirectLayer;
+#[cfg(feature = "XrEquirectLayer")]
+#[allow(unused_imports)]
+pub use gen_XrEquirectLayer::*;
+
+#[cfg(feature = "XrEquirectLayerInit")]
+#[allow(non_snake_case)]
+mod gen_XrEquirectLayerInit;
+#[cfg(feature = "XrEquirectLayerInit")]
+#[allow(unused_imports)]
+pub use gen_XrEquirectLayerInit::*;
+
 #[cfg(feature = "XrEye")]
 #[allow(non_snake_case)]
 mod gen_XrEye;
@@ -11842,6 +11891,76 @@ mod gen_XrLayer;
 #[allow(unused_imports)]
 pub use gen_XrLayer::*;
 
+#[cfg(feature = "XrLayerEvent")]
+#[allow(non_snake_case)]
+mod gen_XrLayerEvent;
+#[cfg(feature = "XrLayerEvent")]
+#[allow(unused_imports)]
+pub use gen_XrLayerEvent::*;
+
+#[cfg(feature = "XrLayerEventInit")]
+#[allow(non_snake_case)]
+mod gen_XrLayerEventInit;
+#[cfg(feature = "XrLayerEventInit")]
+#[allow(unused_imports)]
+pub use gen_XrLayerEventInit::*;
+
+#[cfg(feature = "XrLayerInit")]
+#[allow(non_snake_case)]
+mod gen_XrLayerInit;
+#[cfg(feature = "XrLayerInit")]
+#[allow(unused_imports)]
+pub use gen_XrLayerInit::*;
+
+#[cfg(feature = "XrLayerLayout")]
+#[allow(non_snake_case)]
+mod gen_XrLayerLayout;
+#[cfg(feature = "XrLayerLayout")]
+#[allow(unused_imports)]
+pub use gen_XrLayerLayout::*;
+
+#[cfg(feature = "XrLayerQuality")]
+#[allow(non_snake_case)]
+mod gen_XrLayerQuality;
+#[cfg(feature = "XrLayerQuality")]
+#[allow(unused_imports)]
+pub use gen_XrLayerQuality::*;
+
+#[cfg(feature = "XrMediaBinding")]
+#[allow(non_snake_case)]
+mod gen_XrMediaBinding;
+#[cfg(feature = "XrMediaBinding")]
+#[allow(unused_imports)]
+pub use gen_XrMediaBinding::*;
+
+#[cfg(feature = "XrMediaCylinderLayerInit")]
+#[allow(non_snake_case)]
+mod gen_XrMediaCylinderLayerInit;
+#[cfg(feature = "XrMediaCylinderLayerInit")]
+#[allow(unused_imports)]
+pub use gen_XrMediaCylinderLayerInit::*;
+
+#[cfg(feature = "XrMediaEquirectLayerInit")]
+#[allow(non_snake_case)]
+mod gen_XrMediaEquirectLayerInit;
+#[cfg(feature = "XrMediaEquirectLayerInit")]
+#[allow(unused_imports)]
+pub use gen_XrMediaEquirectLayerInit::*;
+
+#[cfg(feature = "XrMediaLayerInit")]
+#[allow(non_snake_case)]
+mod gen_XrMediaLayerInit;
+#[cfg(feature = "XrMediaLayerInit")]
+#[allow(unused_imports)]
+pub use gen_XrMediaLayerInit::*;
+
+#[cfg(feature = "XrMediaQuadLayerInit")]
+#[allow(non_snake_case)]
+mod gen_XrMediaQuadLayerInit;
+#[cfg(feature = "XrMediaQuadLayerInit")]
+#[allow(unused_imports)]
+pub use gen_XrMediaQuadLayerInit::*;
+
 #[cfg(feature = "XrPermissionDescriptor")]
 #[allow(non_snake_case)]
 mod gen_XrPermissionDescriptor;
@@ -11862,6 +11981,34 @@ mod gen_XrPose;
 #[cfg(feature = "XrPose")]
 #[allow(unused_imports)]
 pub use gen_XrPose::*;
+
+#[cfg(feature = "XrProjectionLayer")]
+#[allow(non_snake_case)]
+mod gen_XrProjectionLayer;
+#[cfg(feature = "XrProjectionLayer")]
+#[allow(unused_imports)]
+pub use gen_XrProjectionLayer::*;
+
+#[cfg(feature = "XrProjectionLayerInit")]
+#[allow(non_snake_case)]
+mod gen_XrProjectionLayerInit;
+#[cfg(feature = "XrProjectionLayerInit")]
+#[allow(unused_imports)]
+pub use gen_XrProjectionLayerInit::*;
+
+#[cfg(feature = "XrQuadLayer")]
+#[allow(non_snake_case)]
+mod gen_XrQuadLayer;
+#[cfg(feature = "XrQuadLayer")]
+#[allow(unused_imports)]
+pub use gen_XrQuadLayer::*;
+
+#[cfg(feature = "XrQuadLayerInit")]
+#[allow(non_snake_case)]
+mod gen_XrQuadLayerInit;
+#[cfg(feature = "XrQuadLayerInit")]
+#[allow(unused_imports)]
+pub use gen_XrQuadLayerInit::*;
 
 #[cfg(feature = "XrReferenceSpace")]
 #[allow(non_snake_case)]
@@ -11961,6 +12108,13 @@ mod gen_XrSpace;
 #[allow(unused_imports)]
 pub use gen_XrSpace::*;
 
+#[cfg(feature = "XrSubImage")]
+#[allow(non_snake_case)]
+mod gen_XrSubImage;
+#[cfg(feature = "XrSubImage")]
+#[allow(unused_imports)]
+pub use gen_XrSubImage::*;
+
 #[cfg(feature = "XrSystem")]
 #[allow(non_snake_case)]
 mod gen_XrSystem;
@@ -11974,6 +12128,13 @@ mod gen_XrTargetRayMode;
 #[cfg(feature = "XrTargetRayMode")]
 #[allow(unused_imports)]
 pub use gen_XrTargetRayMode::*;
+
+#[cfg(feature = "XrTextureType")]
+#[allow(non_snake_case)]
+mod gen_XrTextureType;
+#[cfg(feature = "XrTextureType")]
+#[allow(unused_imports)]
+pub use gen_XrTextureType::*;
 
 #[cfg(feature = "XrView")]
 #[allow(non_snake_case)]
@@ -12003,6 +12164,13 @@ mod gen_XrVisibilityState;
 #[allow(unused_imports)]
 pub use gen_XrVisibilityState::*;
 
+#[cfg(feature = "XrWebGlBinding")]
+#[allow(non_snake_case)]
+mod gen_XrWebGlBinding;
+#[cfg(feature = "XrWebGlBinding")]
+#[allow(unused_imports)]
+pub use gen_XrWebGlBinding::*;
+
 #[cfg(feature = "XrWebGlLayer")]
 #[allow(non_snake_case)]
 mod gen_XrWebGlLayer;
@@ -12016,6 +12184,13 @@ mod gen_XrWebGlLayerInit;
 #[cfg(feature = "XrWebGlLayerInit")]
 #[allow(unused_imports)]
 pub use gen_XrWebGlLayerInit::*;
+
+#[cfg(feature = "XrWebGlSubImage")]
+#[allow(non_snake_case)]
+mod gen_XrWebGlSubImage;
+#[cfg(feature = "XrWebGlSubImage")]
+#[allow(unused_imports)]
+pub use gen_XrWebGlSubImage::*;
 
 #[cfg(feature = "XrgpuBinding")]
 #[allow(non_snake_case)]

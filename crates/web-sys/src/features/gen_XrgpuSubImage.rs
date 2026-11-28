@@ -6,6 +6,7 @@ use wasm_bindgen::prelude::*;
 #[wasm_bindgen]
 extern "C" {
     #[wasm_bindgen(
+        extends = "XrSubImage",
         extends = "::js_sys::Object",
         js_name = "XRGPUSubImage",
         typescript_type = "XRGPUSubImage"

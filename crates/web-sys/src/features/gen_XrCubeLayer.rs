@@ -1,0 +1,96 @@
+#![allow(unused_imports)]
+#![allow(clippy::all)]
+use super::*;
+use wasm_bindgen::prelude::*;
+#[cfg(web_sys_unstable_apis)]
+#[wasm_bindgen]
+extern "C" {
+    #[wasm_bindgen(
+        extends = "XrCompositionLayer",
+        extends = "XrLayer",
+        extends = "EventTarget",
+        extends = "::js_sys::Object",
+        js_name = "XRCubeLayer",
+        typescript_type = "XRCubeLayer"
+    )]
+    #[derive(Debug, Clone, PartialEq, Eq)]
+    #[doc = "The `XrCubeLayer` class."]
+    #[doc = ""]
+    #[doc = "[MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/XRCubeLayer)"]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrCubeLayer`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    pub type XrCubeLayer;
+    #[cfg(web_sys_unstable_apis)]
+    #[cfg(feature = "XrSpace")]
+    #[wasm_bindgen(method, getter, js_class = "XRCubeLayer", js_name = "space")]
+    #[doc = "Getter for the `space` field of this object."]
+    #[doc = ""]
+    #[doc = "[MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/XRCubeLayer/space)"]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrCubeLayer`, `XrSpace`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    pub fn space(this: &XrCubeLayer) -> XrSpace;
+    #[cfg(web_sys_unstable_apis)]
+    #[cfg(feature = "XrSpace")]
+    #[wasm_bindgen(method, setter, js_class = "XRCubeLayer", js_name = "space")]
+    #[doc = "Setter for the `space` field of this object."]
+    #[doc = ""]
+    #[doc = "[MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/XRCubeLayer/space)"]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrCubeLayer`, `XrSpace`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    pub fn set_space(this: &XrCubeLayer, value: &XrSpace);
+    #[cfg(web_sys_unstable_apis)]
+    #[cfg(feature = "DomPointReadOnly")]
+    #[wasm_bindgen(method, getter, js_class = "XRCubeLayer", js_name = "orientation")]
+    #[doc = "Getter for the `orientation` field of this object."]
+    #[doc = ""]
+    #[doc = "[MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/XRCubeLayer/orientation)"]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `DomPointReadOnly`, `XrCubeLayer`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    pub fn orientation(this: &XrCubeLayer) -> DomPointReadOnly;
+    #[cfg(web_sys_unstable_apis)]
+    #[cfg(feature = "DomPointReadOnly")]
+    #[wasm_bindgen(method, setter, js_class = "XRCubeLayer", js_name = "orientation")]
+    #[doc = "Setter for the `orientation` field of this object."]
+    #[doc = ""]
+    #[doc = "[MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/XRCubeLayer/orientation)"]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `DomPointReadOnly`, `XrCubeLayer`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    pub fn set_orientation(this: &XrCubeLayer, value: &DomPointReadOnly);
+    #[cfg(web_sys_unstable_apis)]
+    #[wasm_bindgen(method, getter, js_class = "XRCubeLayer", js_name = "onredraw")]
+    #[doc = "Getter for the `onredraw` field of this object."]
+    #[doc = ""]
+    #[doc = "[MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/XRCubeLayer/onredraw)"]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrCubeLayer`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    pub fn onredraw(this: &XrCubeLayer) -> Option<::js_sys::Function>;
+    #[cfg(web_sys_unstable_apis)]
+    #[wasm_bindgen(method, setter, js_class = "XRCubeLayer", js_name = "onredraw")]
+    #[doc = "Setter for the `onredraw` field of this object."]
+    #[doc = ""]
+    #[doc = "[MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/XRCubeLayer/onredraw)"]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrCubeLayer`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    pub fn set_onredraw(this: &XrCubeLayer, value: Option<&::js_sys::Function>);
+}

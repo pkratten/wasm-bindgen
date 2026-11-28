@@ -70,4 +70,16 @@ extern "C" {
     #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
     #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
     pub fn base_layer(this: &XrRenderState) -> Option<XrWebGlLayer>;
+    #[cfg(web_sys_unstable_apis)]
+    #[cfg(feature = "XrLayer")]
+    #[wasm_bindgen(method, getter, js_class = "XRRenderState", js_name = "layers")]
+    #[doc = "Getter for the `layers` field of this object."]
+    #[doc = ""]
+    #[doc = "[MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/XRRenderState/layers)"]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrLayer`, `XrRenderState`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    pub fn layers(this: &XrRenderState) -> ::js_sys::Array<XrLayer>;
 }
