@@ -47,6 +47,22 @@ extern "C" {
         method,
         getter,
         js_class = "XRRenderState",
+        js_name = "passthroughFullyObscured"
+    )]
+    #[doc = "Getter for the `passthroughFullyObscured` field of this object."]
+    #[doc = ""]
+    #[doc = "[MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/XRRenderState/passthroughFullyObscured)"]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrRenderState`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    pub fn passthrough_fully_obscured(this: &XrRenderState) -> Option<bool>;
+    #[cfg(web_sys_unstable_apis)]
+    #[wasm_bindgen(
+        method,
+        getter,
+        js_class = "XRRenderState",
         js_name = "inlineVerticalFieldOfView"
     )]
     #[doc = "Getter for the `inlineVerticalFieldOfView` field of this object."]

@@ -108,6 +108,24 @@ extern "C" {
     #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
     #[wasm_bindgen(method, setter = "layers")]
     pub fn set_layers(this: &XrRenderStateInit, val: Option<&[XrLayer]>);
+    #[cfg(web_sys_unstable_apis)]
+    #[doc = "Get the `passthroughFullyObscured` field of this object."]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrRenderStateInit`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    #[wasm_bindgen(method, getter = "passthroughFullyObscured")]
+    pub fn get_passthrough_fully_obscured(this: &XrRenderStateInit) -> Option<bool>;
+    #[cfg(web_sys_unstable_apis)]
+    #[doc = "Change the `passthroughFullyObscured` field of this object."]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrRenderStateInit`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    #[wasm_bindgen(method, setter = "passthroughFullyObscured")]
+    pub fn set_passthrough_fully_obscured(this: &XrRenderStateInit, val: bool);
 }
 #[cfg(web_sys_unstable_apis)]
 impl XrRenderStateInit {
@@ -152,6 +170,12 @@ impl XrRenderStateInit {
     #[deprecated = "Use `set_layers()` instead."]
     pub fn layers(&mut self, val: Option<&[XrLayer]>) -> &mut Self {
         self.set_layers(val);
+        self
+    }
+    #[cfg(web_sys_unstable_apis)]
+    #[deprecated = "Use `set_passthrough_fully_obscured()` instead."]
+    pub fn passthrough_fully_obscured(&mut self, val: bool) -> &mut Self {
+        self.set_passthrough_fully_obscured(val);
         self
     }
 }

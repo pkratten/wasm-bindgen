@@ -85,6 +85,45 @@ extern "C" {
     #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
     pub fn input_sources(this: &XrSession) -> XrInputSourceArray;
     #[cfg(web_sys_unstable_apis)]
+    #[cfg(feature = "XrInputSourceArray")]
+    #[wasm_bindgen(method, getter, js_class = "XRSession", js_name = "trackedSources")]
+    #[doc = "Getter for the `trackedSources` field of this object."]
+    #[doc = ""]
+    #[doc = "[MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/XRSession/trackedSources)"]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrInputSourceArray`, `XrSession`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    pub fn tracked_sources(this: &XrSession) -> XrInputSourceArray;
+    #[cfg(web_sys_unstable_apis)]
+    #[wasm_bindgen(method, getter, js_class = "XRSession", js_name = "enabledFeatures")]
+    #[doc = "Getter for the `enabledFeatures` field of this object."]
+    #[doc = ""]
+    #[doc = "[MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/XRSession/enabledFeatures)"]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrSession`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    pub fn enabled_features(this: &XrSession) -> ::js_sys::Array<::js_sys::JsString>;
+    #[cfg(web_sys_unstable_apis)]
+    #[wasm_bindgen(
+        method,
+        getter,
+        js_class = "XRSession",
+        js_name = "isSystemKeyboardSupported"
+    )]
+    #[doc = "Getter for the `isSystemKeyboardSupported` field of this object."]
+    #[doc = ""]
+    #[doc = "[MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/XRSession/isSystemKeyboardSupported)"]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrSession`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    pub fn is_system_keyboard_supported(this: &XrSession) -> bool;
+    #[cfg(web_sys_unstable_apis)]
     #[wasm_bindgen(method, getter, js_class = "XRSession", js_name = "onend")]
     #[doc = "Getter for the `onend` field of this object."]
     #[doc = ""]

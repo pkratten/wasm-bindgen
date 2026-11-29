@@ -14,4 +14,5 @@ pub enum XrTargetRayMode {
     Gaze = "gaze",
     TrackedPointer = "tracked-pointer",
     Screen = "screen",
+    TransientPointer = "transient-pointer",
 }

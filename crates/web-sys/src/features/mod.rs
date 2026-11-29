@@ -11821,6 +11821,20 @@ mod gen_XrHandJoint;
 #[allow(unused_imports)]
 pub use gen_XrHandJoint::*;
 
+#[cfg(feature = "XrHandTrackingFrequencyHint")]
+#[allow(non_snake_case)]
+mod gen_XrHandTrackingFrequencyHint;
+#[cfg(feature = "XrHandTrackingFrequencyHint")]
+#[allow(unused_imports)]
+pub use gen_XrHandTrackingFrequencyHint::*;
+
+#[cfg(feature = "XrHandTrackingStateInit")]
+#[allow(non_snake_case)]
+mod gen_XrHandTrackingStateInit;
+#[cfg(feature = "XrHandTrackingStateInit")]
+#[allow(unused_imports)]
+pub use gen_XrHandTrackingStateInit::*;
+
 #[cfg(feature = "XrHandedness")]
 #[allow(non_snake_case)]
 mod gen_XrHandedness;
@@ -12156,6 +12170,20 @@ mod gen_XrViewport;
 #[cfg(feature = "XrViewport")]
 #[allow(unused_imports)]
 pub use gen_XrViewport::*;
+
+#[cfg(feature = "XrVisibilityMaskChangeEvent")]
+#[allow(non_snake_case)]
+mod gen_XrVisibilityMaskChangeEvent;
+#[cfg(feature = "XrVisibilityMaskChangeEvent")]
+#[allow(unused_imports)]
+pub use gen_XrVisibilityMaskChangeEvent::*;
+
+#[cfg(feature = "XrVisibilityMaskChangeEventInit")]
+#[allow(non_snake_case)]
+mod gen_XrVisibilityMaskChangeEventInit;
+#[cfg(feature = "XrVisibilityMaskChangeEventInit")]
+#[allow(unused_imports)]
+pub use gen_XrVisibilityMaskChangeEventInit::*;
 
 #[cfg(feature = "XrVisibilityState")]
 #[allow(non_snake_case)]

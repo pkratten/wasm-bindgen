@@ -33,6 +33,33 @@ extern "C" {
     #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
     pub fn eye(this: &XrView) -> XrEye;
     #[cfg(web_sys_unstable_apis)]
+    #[wasm_bindgen(method, getter, js_class = "XRView", js_name = "index")]
+    #[doc = "Getter for the `index` field of this object."]
+    #[doc = ""]
+    #[doc = "[MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/XRView/index)"]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrView`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    pub fn index(this: &XrView) -> u32;
+    #[cfg(web_sys_unstable_apis)]
+    #[wasm_bindgen(
+        method,
+        getter,
+        js_class = "XRView",
+        js_name = "recommendedViewportScale"
+    )]
+    #[doc = "Getter for the `recommendedViewportScale` field of this object."]
+    #[doc = ""]
+    #[doc = "[MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/XRView/recommendedViewportScale)"]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrView`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    pub fn recommended_viewport_scale(this: &XrView) -> Option<f64>;
+    #[cfg(web_sys_unstable_apis)]
     #[wasm_bindgen(method, getter, js_class = "XRView", js_name = "projectionMatrix")]
     #[doc = "Getter for the `projectionMatrix` field of this object."]
     #[doc = ""]
@@ -55,22 +82,6 @@ extern "C" {
     #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
     #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
     pub fn transform(this: &XrView) -> XrRigidTransform;
-    #[cfg(web_sys_unstable_apis)]
-    #[wasm_bindgen(
-        method,
-        getter,
-        js_class = "XRView",
-        js_name = "recommendedViewportScale"
-    )]
-    #[doc = "Getter for the `recommendedViewportScale` field of this object."]
-    #[doc = ""]
-    #[doc = "[MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/XRView/recommendedViewportScale)"]
-    #[doc = ""]
-    #[doc = "*This API requires the following crate features to be activated: `XrView`*"]
-    #[doc = ""]
-    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
-    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
-    pub fn recommended_viewport_scale(this: &XrView) -> Option<f64>;
     #[cfg(web_sys_unstable_apis)]
     #[wasm_bindgen(method, js_class = "XRView", js_name = "requestViewportScale")]
     #[doc = "The `requestViewportScale()` method."]

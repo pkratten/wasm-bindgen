@@ -32,7 +32,7 @@ extern "C" {
     #[doc = ""]
     #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
     #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
-    pub fn granted(this: &XrPermissionStatus) -> ::js_sys::Array;
+    pub fn granted(this: &XrPermissionStatus) -> ::js_sys::Array<::js_sys::JsString>;
     #[cfg(web_sys_unstable_apis)]
     #[wasm_bindgen(method, setter, js_class = "XRPermissionStatus", js_name = "granted")]
     #[doc = "Setter for the `granted` field of this object."]
@@ -43,5 +43,5 @@ extern "C" {
     #[doc = ""]
     #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
     #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
-    pub fn set_granted(this: &XrPermissionStatus, value: &[::wasm_bindgen::JsValue]);
+    pub fn set_granted(this: &XrPermissionStatus, value: &[::js_sys::JsString]);
 }

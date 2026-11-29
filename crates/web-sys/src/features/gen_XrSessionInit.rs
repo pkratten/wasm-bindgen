@@ -15,6 +15,26 @@ extern "C" {
     #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
     pub type XrSessionInit;
     #[cfg(web_sys_unstable_apis)]
+    #[cfg(feature = "XrHandTrackingStateInit")]
+    #[doc = "Get the `handTracking` field of this object."]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrHandTrackingStateInit`, `XrSessionInit`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    #[wasm_bindgen(method, getter = "handTracking")]
+    pub fn get_hand_tracking(this: &XrSessionInit) -> Option<XrHandTrackingStateInit>;
+    #[cfg(web_sys_unstable_apis)]
+    #[cfg(feature = "XrHandTrackingStateInit")]
+    #[doc = "Change the `handTracking` field of this object."]
+    #[doc = ""]
+    #[doc = "*This API requires the following crate features to be activated: `XrHandTrackingStateInit`, `XrSessionInit`*"]
+    #[doc = ""]
+    #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
+    #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
+    #[wasm_bindgen(method, setter = "handTracking")]
+    pub fn set_hand_tracking(this: &XrSessionInit, val: &XrHandTrackingStateInit);
+    #[cfg(web_sys_unstable_apis)]
     #[doc = "Get the `optionalFeatures` field of this object."]
     #[doc = ""]
     #[doc = "*This API requires the following crate features to be activated: `XrSessionInit`*"]
@@ -22,7 +42,9 @@ extern "C" {
     #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
     #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
     #[wasm_bindgen(method, getter = "optionalFeatures")]
-    pub fn get_optional_features(this: &XrSessionInit) -> Option<::js_sys::Array>;
+    pub fn get_optional_features(
+        this: &XrSessionInit,
+    ) -> Option<::js_sys::Array<::js_sys::JsString>>;
     #[cfg(web_sys_unstable_apis)]
     #[doc = "Change the `optionalFeatures` field of this object."]
     #[doc = ""]
@@ -31,7 +53,7 @@ extern "C" {
     #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
     #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
     #[wasm_bindgen(method, setter = "optionalFeatures")]
-    pub fn set_optional_features(this: &XrSessionInit, val: &[::wasm_bindgen::JsValue]);
+    pub fn set_optional_features(this: &XrSessionInit, val: &[::js_sys::JsString]);
     #[cfg(web_sys_unstable_apis)]
     #[doc = "Get the `requiredFeatures` field of this object."]
     #[doc = ""]
@@ -40,7 +62,9 @@ extern "C" {
     #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
     #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
     #[wasm_bindgen(method, getter = "requiredFeatures")]
-    pub fn get_required_features(this: &XrSessionInit) -> Option<::js_sys::Array>;
+    pub fn get_required_features(
+        this: &XrSessionInit,
+    ) -> Option<::js_sys::Array<::js_sys::JsString>>;
     #[cfg(web_sys_unstable_apis)]
     #[doc = "Change the `requiredFeatures` field of this object."]
     #[doc = ""]
@@ -49,7 +73,7 @@ extern "C" {
     #[doc = "*This API is unstable and requires `--cfg=web_sys_unstable_apis` to be activated, as"]
     #[doc = "[described in the `wasm-bindgen` guide](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html)*"]
     #[wasm_bindgen(method, setter = "requiredFeatures")]
-    pub fn set_required_features(this: &XrSessionInit, val: &[::wasm_bindgen::JsValue]);
+    pub fn set_required_features(this: &XrSessionInit, val: &[::js_sys::JsString]);
 }
 #[cfg(web_sys_unstable_apis)]
 impl XrSessionInit {
@@ -65,14 +89,21 @@ impl XrSessionInit {
         ret
     }
     #[cfg(web_sys_unstable_apis)]
+    #[cfg(feature = "XrHandTrackingStateInit")]
+    #[deprecated = "Use `set_hand_tracking()` instead."]
+    pub fn hand_tracking(&mut self, val: &XrHandTrackingStateInit) -> &mut Self {
+        self.set_hand_tracking(val);
+        self
+    }
+    #[cfg(web_sys_unstable_apis)]
     #[deprecated = "Use `set_optional_features()` instead."]
-    pub fn optional_features(&mut self, val: &[::wasm_bindgen::JsValue]) -> &mut Self {
+    pub fn optional_features(&mut self, val: &[::js_sys::JsString]) -> &mut Self {
         self.set_optional_features(val);
         self
     }
     #[cfg(web_sys_unstable_apis)]
     #[deprecated = "Use `set_required_features()` instead."]
-    pub fn required_features(&mut self, val: &[::wasm_bindgen::JsValue]) -> &mut Self {
+    pub fn required_features(&mut self, val: &[::js_sys::JsString]) -> &mut Self {
         self.set_required_features(val);
         self
     }

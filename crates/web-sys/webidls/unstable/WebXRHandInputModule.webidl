@@ -1,10 +1,23 @@
 /* -*- Mode: IDL; tab-width: 2; indent-tabs-mode: nil; c-basic-offset: 2 -*- */
 /*
- * WebXR Device API
- * W3C Working Draft, 19 April 2022
+ * WebXR Hand Input Module
+ * W3C Working Draft, 29 October 2026
  * The origin of this IDL file is:
- * https://www.w3.org/TR/2022/WD-webxr-hand-input-1-20220419/
+ * https://www.w3.org/TR/2026/WD-webxr-hand-input-1-20261029/
  */
+
+enum XRHandTrackingFrequencyHint {
+  "default",
+  "high"
+};
+
+dictionary XRHandTrackingStateInit {
+  XRHandTrackingFrequencyHint frequencyHint = "default";
+};
+
+partial dictionary XRSessionInit {
+  XRHandTrackingStateInit handTracking;
+};
 
 partial interface XRInputSource {
    [SameObject] readonly attribute XRHand? hand;
